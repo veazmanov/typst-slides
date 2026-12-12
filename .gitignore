@@ -1,0 +1,12 @@
+*.pdf
+.DS_Store
+
+# Third-party images kept on disk but not published (see README)
+raj-presentation-slides/img/cover.png
+raj-presentation-slides/img/drakememe.png
+raj-presentation-slides/img/drakememe2.png
+raj-presentation-slides/img/grumeme.png
+raj-presentation-slides/img/fortwilliam.jpg
+raj-presentation-slides/img/chapter4.png
+raj-presentation-slides/img/conclusion.png
+raj-presentation-slides/img/lab/
